@@ -219,12 +219,26 @@ az acr create \
   ![nimbus](./image/nimbus.PNG)
 
   #### Step 3: Authenticate to ACR
+ 
+ ```
+ docker acr login nimbusregistry123 
+ ```
 
  ![login](./image/Login.PNG)  
 
 #### Step 4: Tag your local image
+
+```
+ docker tag numbus-website:v1 nimbusregistry123.azurerc.io/nimbus-website:v1
+ ```
+
 ![tag](./image/tag.PNG)
 
 #### Step 5: Push to ACR
+
+```
+docker push nimbusregitry123.azurecr.io/nimbus-website:v1
+```
+
 
 ![push](./image/push.PNG)
