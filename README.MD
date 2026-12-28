@@ -11,12 +11,12 @@ This is a static website showcasing Nimbus Compute's services including:
 
 ## Features
 
-- 📱 **Responsive Design**: Mobile-first approach with hamburger navigation
-- ⚡ **Fast Loading**: Pure HTML, CSS, and vanilla JavaScript
-- 🎨 **Modern UI**: Clean design with gradients and smooth animations
-- ♿ **Accessible**: ARIA labels and semantic HTML
-- 📧 **Contact Form**: Interactive form with validation
-- 🔗 **Smooth Scrolling**: Anchor navigation with offset for fixed header
+-  **Responsive Design**: Mobile-first approach with hamburger navigation
+-  **Fast Loading**: Pure HTML, CSS, and vanilla JavaScript
+-  **Modern UI**: Clean design with gradients and smooth animations
+-  **Accessible**: ARIA labels and semantic HTML
+-  **Contact Form**: Interactive form with validation
+-  **Smooth Scrolling**: Anchor navigation with offset for fixed header
 
 ## Project Structure
 
@@ -110,11 +110,11 @@ The project includes Docker configuration for containerized deployment:
 
 ## Browser Support
 
-- ✅ Chrome (latest)
-- ✅ Firefox (latest)
-- ✅ Safari (latest)
-- ✅ Edge (latest)
-- ⚠️ IE11 (basic functionality, some CSS features may not work)
+-  Chrome (latest)
+-  Firefox (latest)
+-  Safari (latest)
+-  Edge (latest)
+-  IE11 (basic functionality, some CSS features may not work)
 
 ## Technical Details
 
@@ -191,8 +191,6 @@ For questions about the website or services, please contact Nimbus Compute throu
 
 ---
 
-**Built with ❤️ for pragmatic DevOps education and training**
-
 
 ### TAGGING AND PUSHING DOCKER IMAGE TO ACR
 
@@ -237,7 +235,7 @@ az acr create \
 #### Step 5: Push to ACR
 
 ```
-docker push nimbusregitry123.azurecr.io/nimbus-website:v1
+docker push -- name nimbusregitry123.azurecr.io/nimbus-website:v1
 ```
 
 
