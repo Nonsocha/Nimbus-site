@@ -219,7 +219,7 @@ az acr create \
   #### Step 3: Authenticate to ACR
  
  ```
- docker acr login nimbusregistry123 
+ docker acr login --name nimbusregistry123 
  ```
 
  ![login](./image/Login.PNG)  
@@ -235,7 +235,7 @@ az acr create \
 #### Step 5: Push to ACR
 
 ```
-docker push -- name nimbusregitry123.azurecr.io/nimbus-website:v1
+docker push  nimbusregitry123.azurecr.io/nimbus-website:v1
 ```
 
 
